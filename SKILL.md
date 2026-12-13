@@ -9,6 +9,12 @@ If this is not relevant, load Remotion Best Practices (`remotion-best-practices`
 
 `MUST` marks requirements, `SHOULD` recommendations, `MAY` optional actions, and `CAN` capabilities. Apply them to the requested task.
 
+## House adaptation — how lugas works
+
+- Verify look changes on rendered output: stills of the actual composition while iterating, and frames from the FINAL rendered file before calling a video done — markup that "should" render a certain way is not evidence.
+- One render at a time on this VM; compositions and scratch live under ~/workspace.
+- If the video is for one of lugas's channels, channel PATEN rules (resolution, subtitles, safe zones) override generic markup guidance; flag conflicts to lugas.
+
 ## Preserve user changes
 
 Users may make edits in the code outside of the conversation.
